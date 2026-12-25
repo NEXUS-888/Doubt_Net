@@ -25,3 +25,5 @@ Thumbs.db
 
 # Test audit outputs
 output/
+server/server_error.txt
+server/server_output.txt
